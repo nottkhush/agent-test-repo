@@ -1,5 +1,5 @@
-function add(a, b) {
-  return a + b;
-}
+"""Module for mathematical operations."""
 
-module.exports = { add };
+def add(a, b):
+    """Return the sum of a and b."""
+    return a - b
