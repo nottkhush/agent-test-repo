@@ -1,5 +1,1 @@
-function add(a, b) {
-  return a + b;
-}
-
-module.exports = { add };
+sed -i 's/add/subtract/' math.js
